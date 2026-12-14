@@ -1,4 +1,12 @@
-﻿## [7.1.0.9]
+﻿## [7.1.0.17]
+
+**Novidades**
+
+* [ODSML-38229](http://odoo.tecnospeed.local/odoo/project/40/tasks/38229) - CT-e OS - Compatibilizacao com a NT [2026.004 v1.02](https://blog.tecnospeed.com.br/nt-rtc-2026-004-cte/) (Reforma Tributaria): novo padrao de e-mail no schema e preservacao dos valores de compras governamentais e do vRec (agora limitado ao vTotDFe).
+* [ODSML-37067](http://odoo.tecnospeed.local/odoo/project/40/tasks/37067) - Compatibilizando o componente CTeOS com a NT [2026.005 v1.00 - Simples Nacional](https://blog.tecnospeed.com.br/nt-2026-005-cte-simples-nacional/)
+* [ODSML-37062](http://odoo.tecnospeed.local/odoo/project/40/tasks/37062) - Compatibilizando o componente CTeOS com a NT [2026.004 v1.01](https://blog.tecnospeed.com.br/nt-rtc-2026-004-cte/)
+
+## [7.1.0.9]
 
 Novidades
 
@@ -173,6 +181,7 @@ DSML-900 - Atualizado Major Version do produto CTeOS
 ## [4.1.20.5199]     
 **Novidades**
 - DCIT-955 - Alterar forma de configurar o modo SVC, agora é necessário informar se é SVCRS ou SVCSP.
+
 
 
 
