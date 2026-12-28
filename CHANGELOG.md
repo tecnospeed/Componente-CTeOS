@@ -1,4 +1,12 @@
-﻿## [7.1.0.17]
+﻿## [7.1.0.18]
+
+## Comp - CTeOS 12/2026 -2
+
+Novidades
+
+* [ODSML-38041](http://odoo.tecnospeed.local/odoo/project/40/tasks/38041) - Disponibilizada a contingência offline no CT-e OS (`moCTEOSCO` / `moCTEOSCOX` = 4 / `CONTINGENCIA OFFLINE`), com assinatura do QR Code e impressão da DACTE em contingência para `tpEmis = 2`. Removido o modo FSDA (`moFSDA` / `moFSDAX`), que não é mais suportado.
+
+## [7.1.0.17]
 
 **Novidades**
 
@@ -181,6 +189,7 @@ DSML-900 - Atualizado Major Version do produto CTeOS
 ## [4.1.20.5199]     
 **Novidades**
 - DCIT-955 - Alterar forma de configurar o modo SVC, agora é necessário informar se é SVCRS ou SVCSP.
+
 
 
 
